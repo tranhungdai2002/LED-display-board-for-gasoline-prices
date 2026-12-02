@@ -1,16 +1,8 @@
 # Giải pháp điều khiển tập trung hệ thống bảng LED hiển thị giá xăng dầu
 
-Đồ án tốt nghiệp tại Đại học Bách khoa Hà Nội. Hệ thống cho phép người vận hành nhập giá xăng dầu trên dashboard và cập nhật bảng LED từ xa. Node-RED lưu lịch sử giá vào MySQL và gửi dữ liệu qua MQTT. Gateway ESP32 chuyển tiếp dữ liệu qua LoRa đến ESP32 điều khiển bảng LED P5.
+Hệ thống cho phép người vận hành nhập giá xăng dầu trên dashboard và cập nhật bảng LED từ xa. Node-RED lưu lịch sử giá vào MySQL và gửi dữ liệu qua MQTT. Gateway ESP32 chuyển tiếp dữ liệu qua LoRa đến ESP32 điều khiển bảng LED P5.
 
-[Hướng dẫn cài đặt và chạy thử](San_pham/README.md) · [Thiết kế phần cứng](Mạch_mô_phỏng/) · [Báo cáo đồ án](Bao_cao_ĐATNCN_20241_TrieuHoangQuan_TranHungDai.pdf)
-
-## Demo
-
-![Nguyên mẫu bảng LED P5 hiển thị giá nhiên liệu bằng chữ đỏ dạng cuộn](docs/images/bang-led-hien-thi-gia.jpg)
-
-*Bảng LED của nguyên mẫu đang hiển thị giá. Nguồn ảnh là Hình 5.4, trang 77 của báo cáo đồ án.*
-
-Các Hình 5.1–5.3 trong [Chương 5 của báo cáo](Bao_cao_ĐATNCN_20241_TrieuHoangQuan_TranHungDai.pdf#page=86) ghi lại màn hình đăng nhập, giao diện quản lý trạm, lịch sử cập nhật giá và khu vực theo dõi phản hồi của bảng LED. Đây là ảnh từ buổi thử nghiệm được ghi trong báo cáo. Độ trễ cập nhật, tầm truyền và tỷ lệ nhận gói chưa có bảng số liệu trong chương này.
+[Hướng dẫn cài đặt và chạy thử](San_pham/README.md) · [Thiết kế phần cứng](Mạch_mô_phỏng/) 
 
 ## Kiến trúc hệ thống
 
@@ -77,11 +69,5 @@ Repo lưu cấu hình từ nguyên mẫu. Trước khi chạy, thay thông tin W
 - Phản hồi từ node cho biết firmware đã nhận nội dung. Giao thức hiện chưa có mã bản tin để ghép phản hồi với từng lần cập nhật. Chỉ báo nhận dữ liệu trên dashboard thay đổi theo bản tin mới nhất.
 - Gateway chưa có cơ chế tự kết nối lại MQTT trong vòng lặp chính và có thể chờ bản tin mới sau khi nhận phản hồi. Cuộn chữ và gửi phản hồi lặp lại trên node LED cũng có thể trì hoãn việc đọc gói kế tiếp.
 - Flow dùng dòng [Node-RED Dashboard đã ngừng duy trì](https://flows.nodered.org/node/node-red-dashboard). Repo chưa ghi lại bộ phiên bản công cụ và thư viện đã dùng trong buổi thử nghiệm.
-
-## Nhóm thực hiện
-
-- **Sinh viên** — Trần Hưng Đại, Triệu Hoàng Quân.
-- **Giảng viên hướng dẫn** — ThS. Phương Xuân Quang.
-- **Đơn vị** — Khoa Điện tử, Trường Điện – Điện tử, Đại học Bách khoa Hà Nội.
 
 Sketch node LED ghi nhận mã mẫu Arduino LoRa được tham khảo từ [Random Nerd Tutorials](https://randomnerdtutorials.com/esp32-lora-rfm95-transceiver-arduino-ide/).
