@@ -1,0 +1,33 @@
+Added Component: Designator=1(ESP32-DEVKITV1)
+Added Pin To Net: NetName=+3.3V Pin=1-1
+Added Pin To Net: NetName=GND Pin=1-2
+Added Pin To Net: NetName=LAT Pin=1-3
+Added Pin To Net: NetName=DIO0 Pin=1-4
+Added Pin To Net: NetName=D Pin=1-5
+Added Pin To Net: NetName=B Pin=1-6
+Added Pin To Net: NetName=G2 Pin=1-7
+Added Pin To Net: NetName=NSS Pin=1-8
+Added Pin To Net: NetName=Net1_9 Pin=1-9
+Added Pin To Net: NetName=MISO Pin=1-10
+Added Pin To Net: NetName=G1 Pin=1-11
+Added Pin To Net: NetName=Net1_12 Pin=1-12
+Added Pin To Net: NetName=Net1_13 Pin=1-13
+Added Pin To Net: NetName=OE Pin=1-14
+Added Pin To Net: NetName=MOSI Pin=1-15
+Added Pin To Net: NetName=Net1_16 Pin=1-16
+Added Pin To Net: NetName=Net1_17 Pin=1-17
+Added Pin To Net: NetName=Net1_18 Pin=1-18
+Added Pin To Net: NetName=Net1_19 Pin=1-19
+Added Pin To Net: NetName=Net1_20 Pin=1-20
+Added Pin To Net: NetName=R1 Pin=1-21
+Added Pin To Net: NetName=B1 Pin=1-22
+Added Pin To Net: NetName=R2 Pin=1-23
+Added Pin To Net: NetName=B2 Pin=1-24
+Added Pin To Net: NetName=A Pin=1-25
+Added Pin To Net: NetName=CLK_LED Pin=1-26
+Added Pin To Net: NetName=C Pin=1-27
+Added Pin To Net: NetName=RST Pin=1-28
+Added Pin To Net: NetName=GND Pin=1-29
+Added Pin To Net: NetName=+5V Pin=1-30
+Added Member To Class: ClassName=Sheet1 Member=Component 1 ESP32DEVKITV1
+Added Room: Name=Sheet1

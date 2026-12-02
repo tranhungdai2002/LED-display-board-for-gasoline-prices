@@ -1,0 +1,8 @@
+Change Component Designator: OldDesignator= NewDesignator=H2
+Change Component Designator: OldDesignator= NewDesignator=H3
+Change Component Designator: OldDesignator=LED_MATRIX NewDesignator=P6
+Change Component Designator: OldDesignator=LORA RA-02 NewDesignator=P5
+Added Pin To Net: NetName=GND Pin=P5-16
+Added Pin To Net: NetName=GND Pin=P6-4
+Added Pin To Net: NetName=GND Pin=P6-8
+Added Member To Class: ClassName=Sheet1 Member=Component H2 HOLE

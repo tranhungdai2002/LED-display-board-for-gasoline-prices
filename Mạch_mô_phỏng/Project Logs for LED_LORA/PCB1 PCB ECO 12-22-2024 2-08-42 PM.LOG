@@ -1,0 +1,147 @@
+Change Component Designator: OldDesignator=? NewDesignator=1
+Change Component Designator: OldDesignator=H? NewDesignator=H1
+Change Component Designator: OldDesignator=H? NewDesignator=H2
+Change Component Designator: OldDesignator=H? NewDesignator=H3
+Change Component Designator: OldDesignator=H? NewDesignator=H4
+Change Component Designator: OldDesignator=JACK? NewDesignator=JACK1
+Change Component Designator: OldDesignator=P? NewDesignator=P3
+Change Component Designator: OldDesignator=P? NewDesignator=P4
+Change Component Designator: OldDesignator=P? NewDesignator=P5
+Change Component Designator: OldDesignator=P? NewDesignator=P6
+Added Component: Designator=P1(HDR1X15)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=P2(HDR1X15)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+3.3V Pin=1-1
+Added Pin To Net: NetName=+3.3V Pin=P1-15
+Added Pin To Net: NetName=+3.3V Pin=P5-5
+Added Net: Name=+3.3V
+Added Pin To Net: NetName=+5V Pin=1-30
+Added Pin To Net: NetName=+5V Pin=JACK1-1
+Added Pin To Net: NetName=+5V Pin=P2-1
+Added Pin To Net: NetName=+5V Pin=P3-2
+Added Pin To Net: NetName=+5V Pin=P4-2
+Added Net: Name=+5V
+Added Pin To Net: NetName=A Pin=1-25
+Added Pin To Net: NetName=A Pin=P2-6
+Added Pin To Net: NetName=A Pin=P6-9
+Added Net: Name=A
+Added Pin To Net: NetName=B1 Pin=1-22
+Added Pin To Net: NetName=B1 Pin=P2-9
+Added Pin To Net: NetName=B1 Pin=P6-3
+Added Net: Name=B1
+Added Pin To Net: NetName=B2 Pin=1-24
+Added Pin To Net: NetName=B2 Pin=P2-7
+Added Pin To Net: NetName=B2 Pin=P6-7
+Added Net: Name=B2
+Added Pin To Net: NetName=B Pin=1-6
+Added Pin To Net: NetName=B Pin=P1-10
+Added Pin To Net: NetName=B Pin=P6-10
+Added Net: Name=B
+Added Pin To Net: NetName=CLK_LED Pin=1-26
+Added Pin To Net: NetName=CLK_LED Pin=P2-5
+Added Pin To Net: NetName=CLK_LED Pin=P6-13
+Added Net: Name=CLK_LED
+Added Pin To Net: NetName=C Pin=1-27
+Added Pin To Net: NetName=C Pin=P2-4
+Added Pin To Net: NetName=C Pin=P6-11
+Added Net: Name=C
+Added Pin To Net: NetName=DIO0 Pin=1-4
+Added Pin To Net: NetName=DIO0 Pin=P1-12
+Added Pin To Net: NetName=DIO0 Pin=P5-9
+Added Net: Name=DIO0
+Added Pin To Net: NetName=D Pin=1-5
+Added Pin To Net: NetName=D Pin=P1-11
+Added Pin To Net: NetName=D Pin=P6-12
+Added Net: Name=D
+Added Pin To Net: NetName=G1 Pin=1-11
+Added Pin To Net: NetName=G1 Pin=P1-5
+Added Pin To Net: NetName=G1 Pin=P6-2
+Added Net: Name=G1
+Added Pin To Net: NetName=G2 Pin=1-7
+Added Pin To Net: NetName=G2 Pin=P1-9
+Added Pin To Net: NetName=G2 Pin=P6-6
+Added Net: Name=G2
+Added Pin To Net: NetName=GND Pin=1-2
+Added Pin To Net: NetName=GND Pin=1-29
+Added Pin To Net: NetName=GND Pin=JACK1-2
+Added Pin To Net: NetName=GND Pin=JACK1-3
+Added Pin To Net: NetName=GND Pin=P1-14
+Added Pin To Net: NetName=GND Pin=P2-2
+Added Pin To Net: NetName=GND Pin=P3-1
+Added Pin To Net: NetName=GND Pin=P4-1
+Added Pin To Net: NetName=GND Pin=P5-1
+Added Pin To Net: NetName=GND Pin=P5-2
+Added Pin To Net: NetName=GND Pin=P5-3
+Added Pin To Net: NetName=GND Pin=P6-16
+Added Net: Name=GND
+Added Pin To Net: NetName=LAT Pin=1-3
+Added Pin To Net: NetName=LAT Pin=P1-13
+Added Pin To Net: NetName=LAT Pin=P6-14
+Added Net: Name=LAT
+Added Pin To Net: NetName=MISO Pin=1-10
+Added Pin To Net: NetName=MISO Pin=P1-6
+Added Pin To Net: NetName=MISO Pin=P5-8
+Added Net: Name=MISO
+Added Pin To Net: NetName=MOSI Pin=1-15
+Added Pin To Net: NetName=MOSI Pin=P1-1
+Added Pin To Net: NetName=MOSI Pin=P5-6
+Added Net: Name=MOSI
+Added Pin To Net: NetName=Net1_9 Pin=1-9
+Added Pin To Net: NetName=Net1_9 Pin=P1-7
+Added Net: Name=Net1_9
+Added Pin To Net: NetName=Net1_12 Pin=1-12
+Added Pin To Net: NetName=Net1_12 Pin=P1-4
+Added Net: Name=Net1_12
+Added Pin To Net: NetName=Net1_13 Pin=1-13
+Added Pin To Net: NetName=Net1_13 Pin=P1-3
+Added Net: Name=Net1_13
+Added Pin To Net: NetName=Net1_16 Pin=1-16
+Added Pin To Net: NetName=Net1_16 Pin=P2-15
+Added Net: Name=Net1_16
+Added Pin To Net: NetName=Net1_17 Pin=1-17
+Added Pin To Net: NetName=Net1_17 Pin=P2-14
+Added Net: Name=Net1_17
+Added Pin To Net: NetName=Net1_18 Pin=1-18
+Added Pin To Net: NetName=Net1_18 Pin=P2-13
+Added Net: Name=Net1_18
+Added Pin To Net: NetName=Net1_19 Pin=1-19
+Added Pin To Net: NetName=Net1_19 Pin=P2-12
+Added Net: Name=Net1_19
+Added Pin To Net: NetName=Net1_20 Pin=1-20
+Added Pin To Net: NetName=Net1_20 Pin=P2-11
+Added Net: Name=Net1_20
+Added Pin To Net: NetName=NSS Pin=1-8
+Added Pin To Net: NetName=NSS Pin=P1-8
+Added Pin To Net: NetName=NSS Pin=P5-4
+Added Net: Name=NSS
+Added Pin To Net: NetName=OE Pin=1-14
+Added Pin To Net: NetName=OE Pin=P1-2
+Added Pin To Net: NetName=OE Pin=P6-15
+Added Net: Name=OE
+Added Pin To Net: NetName=R1 Pin=1-21
+Added Pin To Net: NetName=R1 Pin=P2-10
+Added Pin To Net: NetName=R1 Pin=P6-1
+Added Net: Name=R1
+Added Pin To Net: NetName=R2 Pin=1-23
+Added Pin To Net: NetName=R2 Pin=P2-8
+Added Pin To Net: NetName=R2 Pin=P6-5
+Added Net: Name=R2
+Added Pin To Net: NetName=RST Pin=1-28
+Added Pin To Net: NetName=RST Pin=P2-3
+Added Pin To Net: NetName=RST Pin=P5-7
+Added Net: Name=RST
+Added Pin To Net: NetName=SCK_LORA Pin=P5-10
+Added Net: Name=SCK_LORA
+Added Member To Class: ClassName=Sheet1 Member=Component H2 HOLE
+Added Member To Class: ClassName=Sheet1 Member=Component H3 HOLE
+Added Member To Class: ClassName=Sheet1 Member=Component H4 HOLE
+Added Member To Class: ClassName=Sheet1 Member=Component P1 Header 15
+Added Member To Class: ClassName=Sheet1 Member=Component P2 Header 15
+Added Member To Class: ClassName=Sheet1 Member=Component P3 Header 2H
+Added Member To Class: ClassName=Sheet1 Member=Component P4 Header 2H
+Added Member To Class: ClassName=Sheet1 Member=Component P5 Header 8x2 LORA_RA02
